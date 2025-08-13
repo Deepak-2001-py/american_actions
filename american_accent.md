@@ -765,75 +765,7 @@ Merging “you” to /jə/ or /ju/ in unstressed positions
 
 ---
 
-### Part C: Summary Tables  
 
-#### Table 1: 50 Categories at a Glance  
-| # | Name                       | Formula                     | Signature Example          |
-|---|----------------------------|-----------------------------|----------------------------|
-| 01| Flap T/D                  | V_S + (t\|d) + V_U → /ɾ/   | water → /ˈwɔɾɚ/           |
-| 02| T Glottalization          | /t/ + C → /ʔ/              | button → /ˈbʌʔn̩/          |
-| 03| Final T/D Deletion        | (t\|d) + C → ∅             | best friend → /ˈbɛs fɹɛnd/|
-| 04| Yod Dropping              | (t,d,n,l,s,z) + /ju/ → /u/| Tuesday → /ˈtuzdeɪ/       |
-| 05| Yod Coalescence           | /t/ + /j/ → /tʃ/           | can’t you → /ˈkæntʃə/     |
-| 06| Schwa Reduction           | U-function word → /ə/      | a cup → /ə ˈkʌp/          |
-| 07| Standard Contractions     | X + is → X’s               | she’s → /ʃiz/             |
-| 08| Reduced "and"             | and → /n/                  | bread ’n butter → /bɹɛd n̩/|
-| 09| Reduced "of"              | of → /ə/                   | cup o’ tea → /kʌp ə ti/   |
-| 10| Reduced "to"              | to → /tə/                  | go t’work → /ɡoʊ tə wɝk/  |
-| 11| Reduced "for"             | for → /fɚ/                 | time fer lunch → /taɪm fɚ/|
-| 12| Reduced "you"             | you → /jə/                 | see ya → /si jə/          |
-| 13| Reduced "your"            | your → /jɚ/                | on yer own → /ɑn jɚ oʊn/  |
-| 14| Reduced "that"            | that (conj) → /ðət/        | I think thet → /aɪ θɪŋk ðət/|
-| 15| Reduced "than"            | than → /ðən/               | better th’n → /bɛɾɚ ðən/  |
-| 16| Linking R                 | /ɹ/ + V → /ɹ/              | far away → /fɑɹ əˈweɪ/    |
-| 17| Intrusive R               | V + V → /ɹ/                | idea is → /aɪˈdiɚ ɹɪz/    |
-| 18| Intrusive Y               | /i/ + V → /j/              | she is → /ʃi jɪz/         |
-| 19| Intrusive W               | /u/ + V → /w/              | go out → /ɡoʊ waʊt/       |
-| 20| Vowel-Vowel Linking       | V₁ + V₂ → V₁j/wV₂          | he ate → /hi jeɪt/        |
-| 21| Consonant Assimilation    | C₁ + C₂ → C₂-like C₁       | hot coffee → /hɑʔ kɔfi/   |
-| 22| C-V Linking               | C + V → C_V                | take it → /teɪ kɪt/       |
-| 23| Syllabic N                | /t,d,s,z/ + /ən/ → /n̩/    | button → /bʌʔn̩/           |
-| 24| Syllabic L                | C + /əl/ → /l̩/            | bottle → /bɑɾl̩/          |
-| 25| Syllabic M                | /p,b/ + /əm/ → /m̩/        | rhythm → /ɹɪðm̩/           |
-| 26| -ing Reduction            | -ing → /ɪn/                | somethin’ → /sʌmθɪn/      |
-| 27| H Dropping                | he → /i/                   | givim → /ɡɪvɪm/           |
-| 28| Final Cluster Simplification| C₁C₂ + C → C₁ + C        | lef turn → /lɛf tɝn/      |
-| 29| /t/ + /j/ Palatalization | /t/ + /j/ → /tʃ/           | whachu → /wʌtʃu/          |
-| 30| /d/ + /j/ Palatalization | /d/ + /j/ → /dʒ/           | didja → /dɪdʒə/           |
-| 31| /n/ → /m/ Assimilation   | /n/ + /p,b,m/ → /m/        | im bed → /ɪm bɛd/         |
-| 32| /n/ → /ŋ/ Assimilation   | /n/ + /k,g/ → /ŋ/          | ing case → /ɪŋ keɪs/      |
-| 33| /s/ + /j/ Coalescence    | /s/ + /j/ → /ʃ/            | mish you → /mɪʃ jə/       |
-| 34| /z/ + /j/ Coalescence    | /z/ + /j/ → /ʒ/            | becaush you → /bɪkɔʒ jə/  |
-| 35| /v/ Elision in "of"      | of + C → /ə/               | kinda → /kaɪndə/          |
-| 36| /h/ Elision in "have"    | have → /əv/                | shoulda → /ʃʊdə/          |
-| 37| /t/ Elision in Negatives | don’t + C → don’           | don’ know → /doʊ noʊ/     |
-| 38| /d/ Elision in "and"     | and + C → /n/              | bread ’n → /bɹɛd n̩/       |
-| 39| /t,d/ Elision in Clusters| C₁(t/d)C₂ → C₁C₂           | exac’ly → /ɪɡzækli/       |
-| 40| "because" Reduction      | because → ’cause           | ’cause → /kəz/            |
-| 41| "about" Reduction        | about → ’bout              | ’bout → /baʊt/            |
-| 42| "going to" Reduction     | going to → gonna            | gonna → /ɡənə/            |
-| 43| "want to" Reduction      | want to → wanna             | wanna → /wənə/            |
-| 44| "got to" Reduction       | got to → gotta              | gotta → /ɡɑɾə/            |
-| 45| "have to" Reduction      | have to → hafta             | hafta → /hæftə/           |
-| 46| "has to" Reduction       | has to → hasta              | hasta → /hæstə/           |
-| 47| "them" Reduction         | them → ’em                  | giv’em → /ɡɪvəm/          |
-| 48| "him" Reduction          | him → ’im                   | givim → /ɡɪvɪm/           |
-| 49| "her" Reduction          | her → ’er                   | seer → /siɚ/              |
-| 50| Final /t/ Glottalization | /t/ + C → /ʔ/               | tha’ guy → /ðæʔ ɡaɪ/      |
-
-#### Table 2: Top 10 Speed-Boosters  
-| Pattern                | Tip                                      |
-|------------------------|------------------------------------------|
-| Flap T/D             | Use between stressed/unstressed vowels for rapid /t,d/. |
-| Standard Contractions | Contract "is," "have," "will" for efficiency. |
-| Reduced "to"         | Say /tə/ for "to" before consonants.     |
-| Vowel-Vowel Linking  | Insert /j/ or /w/ glides between vowels. |
-| Schwa Reduction      | Reduce function words to /ə/ (e.g., "the" → /ðə/). |
-| -ing Reduction       | Pronounce "-ing" as /ɪn/ in casual speech. |
-| Final T/D Deletion   | Drop /t,d/ at word end before consonants. |
-| C-V Linking          | Link consonants directly to vowel-starting words. |
-| "gonna" (going to)   | Use /ˈɡənə/ for future intentions.      |
-| "wanna" (want to)    | Use /ˈwənə/ for requests/desires.       |
 
 
 
@@ -4025,5 +3957,6 @@ Below are **25 advanced tongue twisters** curated for PhD-level pronunciation tr
 2. **Contextualization**: Embed twisters in presentation sentences (e.g., "As the data *demonstrates*, these *specific pacifistic statistics...*").  
 3. **Muscle Isolation**: Use minimal pairs (e.g., "sip" vs. "ship") before complex clusters .  
 4. **Recording Analysis**: Compare with native academic speakers (e.g., TED Talks) to identify gaps .  
+
 
 > **Sources**: Linguistics blogs , MIT speech research , clinical phonetics , accent modification guides . For 50+ additional twisters, see [Berlitz](https://www.berlitz.com/blog/english-tongue-twisters) or [OHLA Schools](https://www.ohla.com/blog/).
