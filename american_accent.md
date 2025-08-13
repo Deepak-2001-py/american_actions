@@ -897,19 +897,7 @@ Here are 10 additional connected-speech categories for General American English,
 
 ---
 
-### Summary Table: Additional Categories (51-60)
-| # | Name               | Formula                 | Signature Example          |
-|---|--------------------|-------------------------|----------------------------|
-| 51| Reduced "or"       | or → /ɚ/                | more 'er less → /mɔɹ ɚ lɛs/|
-| 52| "kind of" Fusion   | kind of → /ˈkaɪnɾə/     | kinda hot → /ˈkaɪnɾə hɑt/  |
-| 53| "give me" Reduction| give me → /ˈɡɪmi/       | gimme that → /ˈɡɪmi ðæt/   |
-| 54| "don't know" Fusion| don't know → /dəˈnoʊ/   | I dunno → /aɪ dəˈnoʊ/      |
-| 55| "out of" Reduction | out of → /ˈaʊɾə/        | get outta → /ɡɛt ˈaʊɾə/    |
-| 56| "what do you" Fusion| what do you → /ˈwʌdʒə/  | whaddya want? → /ˈwʌdʒə wɑnt/|
-| 57| "probably" Reduction| probably → /ˈpɹɑbli/    | it's probly → /ɪts ˈpɹɑbli/|
-| 58| "is he/she" Fusion | is he → /ˈɪzi/          | where's he? → /wɛɹ ɪzi/    |
-| 59| "let us" Reduction | let us → /lɛts/         | let's go → /lɛts ɡoʊ/      |
-| 60| "supposed to" Reduction| supposed to → /səˈpoʊstə/ | I'm supposta → /aɪm səˈpoʊstə/|
+
 
 These additions prioritize high-frequency conversational patterns that enable faster speech while maintaining intelligibility, adhering to the math-like rule format and practical focus.
 
@@ -3960,3 +3948,4 @@ Below are **25 advanced tongue twisters** curated for PhD-level pronunciation tr
 
 
 > **Sources**: Linguistics blogs , MIT speech research , clinical phonetics , accent modification guides . For 50+ additional twisters, see [Berlitz](https://www.berlitz.com/blog/english-tongue-twisters) or [OHLA Schools](https://www.ohla.com/blog/).
+
